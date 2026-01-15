@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Fulfillment Automation | Tommy Docks</title>
+    <meta name="description" content="Automate your entire order fulfillment process - from payment to delivery. Built specifically for dock & marine product manufacturers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="logo">
+                <i class="fas fa-anchor"></i>
+                <span>Tommy Docks</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#problem" class="nav-link">The Problem</a></li>
+                <li><a href="#solution" class="nav-link">Solution</a></li>
+                <li><a href="#calculator" class="nav-link">ROI Calculator</a></li>
+                <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+                <li><a href="#case-study" class="nav-link">Case Study</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link cta-link">Get Started</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+            </div>
+            <div class="container hero-content">
+                <span class="hero-tagline">Built specifically for dock &amp; marine product manufacturers</span>
+                <h1 class="hero-title">Stop Drowning in<br><span class="highlight">Order Admin</span></h1>
+                <p class="hero-subtitle">Automate Your Entire Order Fulfillment Process &mdash; From Payment to Delivery</p>
+                <a href="#problem" class="btn btn-primary btn-large">
+                    <span>See How It Works</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">88-118</span>
+                        <span class="hero-stat-label">Hours Saved/Month</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">$161K+</span>
+                        <span class="hero-stat-label">Annual Value</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">7</span>
+                        <span class="hero-stat-label">Week Implementation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section class="problem section" id="problem">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">The Challenge</span>
+                    <h2 class="section-title">Manual Work That Scales<br>With <span class="highlight">Every Order</span></h2>
+                    <p class="section-subtitle">Every order triggers a cascade of repetitive tasks that consume your team's time</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Payment Received</h3>
+                            <p class="timeline-pain"><i class="fas fa-arrow-right"></i> Manual confirmation email</p>
+                        </div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="timeline-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Customer Replies</h3>
+                            <p class="timeline-pain"><i class="fas fa-arrow-right"></i> Manual reading &amp; system updates</p>
+                        </div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="timeline-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Order Approval</h3>
+                            <p class="timeline-pain"><i class="fas fa-arrow-right"></i> Manual 3PL order placement</p>
+                        </div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="timeline-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Shipping Updates</h3>
+                            <p class="timeline-pain"><i class="fas fa-arrow-right"></i> Manual tracking emails</p>
+                        </div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="timeline-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Issues Arise</h3>
+                            <p class="timeline-pain"><i class="fas fa-arrow-right"></i> Manual portal checking</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-callout" data-aos="zoom-in">
+                    <div class="callout-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="callout-content">
+                        <span class="callout-number">40-50</span>
+                        <span class="callout-text">hours per month wasted on repetitive tasks at 150 orders/month</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section class="solution section" id="solution">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">The Solution</span>
+                    <h2 class="section-title">Five Phases to <span class="highlight">Complete Automation</span></h2>
+                    <p class="section-subtitle">Click each phase to see exactly how we eliminate manual work</p>
+                </div>
+
+                <div class="phases">
+                    <!-- Phase 1 -->
+                    <div class="phase-card" data-aos="fade-up">
+                        <div class="phase-header">
+                            <div class="phase-icon">
+                                <i class="fas fa-envelope-circle-check"></i>
+                            </div>
+                            <div class="phase-info">
+                                <span class="phase-number">Phase 1</span>
+                                <h3 class="phase-title">Automated Order Confirmations</h3>
+                            </div>
+                            <div class="phase-time">
+                                <i class="fas fa-clock"></i>
+                                <span>6-8 hrs/mo saved</span>
+                            </div>
+                            <button class="phase-toggle" aria-label="Toggle phase details">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="phase-content">
+                            <div class="phase-details">
+                                <h4>What Happens Automatically:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> System detects new orders from your payment processor</li>
+                                    <li><i class="fas fa-check"></i> Personalized confirmation email sent instantly</li>
+                                    <li><i class="fas fa-check"></i> Includes order details, estimated timeline, and next steps</li>
+                                    <li><i class="fas fa-check"></i> Customer can reply to indicate shipping readiness</li>
+                                </ul>
+                                <div class="phase-benefit">
+                                    <strong>Result:</strong> Zero-touch order acknowledgment. Customers feel taken care of immediately.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phase 2 -->
+                    <div class="phase-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="phase-header">
+                            <div class="phase-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="phase-info">
+                                <span class="phase-number">Phase 2</span>
+                                <h3 class="phase-title">AI-Powered Reply Handler</h3>
+                            </div>
+                            <div class="phase-time">
+                                <i class="fas fa-clock"></i>
+                                <span>15-20 hrs/mo saved</span>
+                            </div>
+                            <button class="phase-toggle" aria-label="Toggle phase details">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="phase-content">
+                            <div class="phase-details">
+                                <h4>Intelligently Handles 4 Categories:</h4>
+                                <div class="category-grid">
+                                    <div class="category">
+                                        <i class="fas fa-thumbs-up"></i>
+                                        <span>Ready to Ship</span>
+                                    </div>
+                                    <div class="category">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <span>Date Changes</span>
+                                    </div>
+                                    <div class="category">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Address Updates</span>
+                                    </div>
+                                    <div class="category">
+                                        <i class="fas fa-question-circle"></i>
+                                        <span>Questions</span>
+                                    </div>
+                                </div>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> AI reads and categorizes every customer reply</li>
+                                    <li><i class="fas fa-check"></i> Updates order status in your system automatically</li>
+                                    <li><i class="fas fa-check"></i> Flags complex issues for human review</li>
+                                    <li><i class="fas fa-check"></i> Sends appropriate acknowledgment responses</li>
+                                </ul>
+                                <div class="phase-benefit">
+                                    <strong>Result:</strong> 85% of replies handled without human intervention.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phase 3 -->
+                    <div class="phase-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="phase-header">
+                            <div class="phase-icon">
+                                <i class="fas fa-boxes-stacked"></i>
+                            </div>
+                            <div class="phase-info">
+                                <span class="phase-number">Phase 3</span>
+                                <h3 class="phase-title">Automated 3PL Order Placement</h3>
+                            </div>
+                            <div class="phase-time">
+                                <i class="fas fa-clock"></i>
+                                <span>25-35 hrs/mo saved</span>
+                            </div>
+                            <button class="phase-toggle" aria-label="Toggle phase details">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="phase-content">
+                            <div class="phase-details">
+                                <h4>Smart Features Built In:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Automatic order routing to correct 3PL partner</li>
+                                    <li><i class="fas fa-check"></i> SKU mapping and inventory verification</li>
+                                    <li><i class="fas fa-check"></i> Multi-shipment coordination for complex orders</li>
+                                    <li><i class="fas fa-check"></i> Real-time confirmation and tracking number capture</li>
+                                    <li><i class="fas fa-check"></i> Exception handling for out-of-stock items</li>
+                                </ul>
+                                <div class="phase-benefit">
+                                    <strong>Result:</strong> Orders flow directly to fulfillment the moment customers confirm readiness.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phase 4 -->
+                    <div class="phase-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="phase-header">
+                            <div class="phase-icon">
+                                <i class="fas fa-bell"></i>
+                            </div>
+                            <div class="phase-info">
+                                <span class="phase-number">Phase 4</span>
+                                <h3 class="phase-title">Automated Shipping Notifications</h3>
+                            </div>
+                            <div class="phase-time">
+                                <i class="fas fa-clock"></i>
+                                <span>12-15 hrs/mo saved</span>
+                            </div>
+                            <button class="phase-toggle" aria-label="Toggle phase details">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="phase-content">
+                            <div class="phase-details">
+                                <h4>Complete Notification Automation:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Automatic tracking emails when orders ship</li>
+                                    <li><i class="fas fa-check"></i> PDF BOL generation and attachment</li>
+                                    <li><i class="fas fa-check"></i> Delivery confirmation notifications</li>
+                                    <li><i class="fas fa-check"></i> Proactive delay alerts to customers</li>
+                                    <li><i class="fas fa-check"></i> LTL freight tracking integration</li>
+                                </ul>
+                                <div class="phase-benefit">
+                                    <strong>Result:</strong> Customers always know their order status without asking.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phase 5 -->
+                    <div class="phase-card phase-featured" data-aos="fade-up" data-aos-delay="400">
+                        <div class="phase-badge">
+                            <i class="fas fa-star"></i> Game Changer
+                        </div>
+                        <div class="phase-header">
+                            <div class="phase-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="phase-info">
+                                <span class="phase-number">Phase 5</span>
+                                <h3 class="phase-title">Order Command Center Dashboard</h3>
+                            </div>
+                            <div class="phase-time">
+                                <i class="fas fa-clock"></i>
+                                <span>30-40 hrs/mo saved</span>
+                            </div>
+                            <button class="phase-toggle" aria-label="Toggle phase details">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="phase-content">
+                            <div class="phase-details">
+                                <h4>Your Complete Order Visibility Platform:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Real-time order status across all 3PLs</li>
+                                    <li><i class="fas fa-check"></i> Instant search by customer, order, or tracking number</li>
+                                    <li><i class="fas fa-check"></i> Automated alerts for exceptions and delays</li>
+                                    <li><i class="fas fa-check"></i> 3PL performance metrics and comparison</li>
+                                    <li><i class="fas fa-check"></i> One-click manual overrides when needed</li>
+                                    <li><i class="fas fa-check"></i> Complete audit trail for every order</li>
+                                </ul>
+                                <div class="phase-benefit">
+                                    <strong>Result:</strong> Answer any customer question in seconds. Spot problems before customers do.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calculator Section -->
+        <section class="calculator section" id="calculator">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Your Savings</span>
+                    <h2 class="section-title">Calculate Your <span class="highlight">ROI</span></h2>
+                    <p class="section-subtitle">See exactly how much time and money you'll save</p>
+                </div>
+
+                <div class="calculator-wrapper" data-aos="fade-up">
+                    <div class="calculator-main">
+                        <div class="calculator-input">
+                            <label for="orderVolume">Monthly Order Volume</label>
+                            <div class="slider-container">
+                                <input type="range" id="orderVolume" min="50" max="500" value="150" step="10">
+                                <div class="slider-value">
+                                    <span id="orderVolumeDisplay">150</span>
+                                    <span>orders/month</span>
+                                </div>
+                            </div>
+                            <div class="slider-labels">
+                                <span>50</span>
+                                <span>500+</span>
+                            </div>
+                        </div>
+
+                        <div class="calculator-results">
+                            <div class="result-card primary">
+                                <div class="result-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="result-content">
+                                    <span class="result-value" id="hoursSaved">88-118</span>
+                                    <span class="result-label">Hours Saved Per Month</span>
+                                </div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <div class="result-content">
+                                    <span class="result-value" id="laborSavings">$2,640-$4,720</span>
+                                    <span class="result-label">Monthly Labor Savings</span>
+                                </div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="result-content">
+                                    <span class="result-value" id="annualValue">$161K-$260K</span>
+                                    <span class="result-label">Annual Value</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="savings-breakdown">
+                        <h3><i class="fas fa-list-check"></i> Savings Breakdown</h3>
+                        <div class="breakdown-items">
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Labor Cost Savings</span>
+                                <span class="breakdown-value" id="laborBreakdown">$31,680-$56,640/yr</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Error Reduction</span>
+                                <span class="breakdown-value" id="errorBreakdown">$18,000-$36,000/yr</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Faster Processing</span>
+                                <span class="breakdown-value" id="processingBreakdown">$24,000-$48,000/yr</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Customer Satisfaction</span>
+                                <span class="breakdown-value" id="satisfactionBreakdown">$36,000-$54,000/yr</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Scalability Value</span>
+                                <span class="breakdown-value" id="scalabilityBreakdown">$36,000-$48,000/yr</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Visibility &amp; Control</span>
+                                <span class="breakdown-value" id="visibilityBreakdown">$15,720-$17,700/yr</span>
+                            </div>
+                        </div>
+                        <div class="breakdown-total">
+                            <span>Total Annual Value</span>
+                            <span id="totalBreakdown">$161,400-$260,340</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p>Calculations based on $30-40/hour fully loaded labor cost. Your actual savings may vary based on current processes and team structure.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Preview Section -->
+        <section class="dashboard-section section" id="dashboard">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Command Center</span>
+                    <h2 class="section-title">Your <span class="highlight">Mission Control</span></h2>
+                    <p class="section-subtitle">Complete visibility into every order, every shipment, every customer</p>
+                </div>
+
+                <div class="dashboard-preview" data-aos="fade-up">
+                    <div class="dashboard-mockup">
+                        <div class="dashboard-header-bar">
+                            <div class="dashboard-logo">
+                                <i class="fas fa-anchor"></i>
+                                <span>Order Command Center</span>
+                            </div>
+                            <div class="dashboard-search">
+                                <i class="fas fa-search"></i>
+                                <span>Search orders, customers, tracking...</span>
+                            </div>
+                            <div class="dashboard-user">
+                                <i class="fas fa-bell"></i>
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-body">
+                            <div class="dashboard-sidebar">
+                                <div class="sidebar-item active">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>Dashboard</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-box"></i>
+                                    <span>Orders</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-truck"></i>
+                                    <span>Shipments</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-warehouse"></i>
+                                    <span>3PL Partners</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Analytics</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-cog"></i>
+                                    <span>Settings</span>
+                                </div>
+                            </div>
+
+                            <div class="dashboard-main">
+                                <div class="dashboard-stats-row">
+                                    <div class="dash-stat">
+                                        <span class="dash-stat-value">247</span>
+                                        <span class="dash-stat-label">Active Orders</span>
+                                    </div>
+                                    <div class="dash-stat">
+                                        <span class="dash-stat-value">18</span>
+                                        <span class="dash-stat-label">Shipping Today</span>
+                                    </div>
+                                    <div class="dash-stat">
+                                        <span class="dash-stat-value">3</span>
+                                        <span class="dash-stat-label">Need Attention</span>
+                                    </div>
+                                    <div class="dash-stat">
+                                        <span class="dash-stat-value">98.2%</span>
+                                        <span class="dash-stat-label">On-Time Rate</span>
+                                    </div>
+                                </div>
+
+                                <div class="dashboard-content-grid">
+                                    <div class="dash-card orders-status">
+                                        <h4><i class="fas fa-chart-pie"></i> Orders by Status</h4>
+                                        <div class="status-bars">
+                                            <div class="status-bar">
+                                                <span class="status-label">
+                                                    <span class="status-dot confirmed"></span>
+                                                    Confirmed
+                                                </span>
+                                                <div class="status-progress">
+                                                    <div class="status-fill" style="width: 65%"></div>
+                                                </div>
+                                                <span class="status-count">89</span>
+                                            </div>
+                                            <div class="status-bar">
+                                                <span class="status-label">
+                                                    <span class="status-dot processing"></span>
+                                                    Processing
+                                                </span>
+                                                <div class="status-progress">
+                                                    <div class="status-fill" style="width: 45%"></div>
+                                                </div>
+                                                <span class="status-count">62</span>
+                                            </div>
+                                            <div class="status-bar">
+                                                <span class="status-label">
+                                                    <span class="status-dot shipped"></span>
+                                                    Shipped
+                                                </span>
+                                                <div class="status-progress">
+                                                    <div class="status-fill" style="width: 55%"></div>
+                                                </div>
+                                                <span class="status-count">78</span>
+                                            </div>
+                                            <div class="status-bar">
+                                                <span class="status-label">
+                                                    <span class="status-dot delivered"></span>
+                                                    Delivered
+                                                </span>
+                                                <div class="status-progress">
+                                                    <div class="status-fill" style="width: 15%"></div>
+                                                </div>
+                                                <span class="status-count">18</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="dash-card alerts-panel">
+                                        <h4><i class="fas fa-bell"></i> Active Alerts</h4>
+                                        <div class="alerts-list">
+                                            <div class="alert-item warning">
+                                                <i class="fas fa-exclamation-triangle"></i>
+                                                <div class="alert-text">
+                                                    <span>Order #4521 - Delivery delayed</span>
+                                                    <small>Expected: Jan 18 &rarr; Jan 20</small>
+                                                </div>
+                                            </div>
+                                            <div class="alert-item info">
+                                                <i class="fas fa-info-circle"></i>
+                                                <div class="alert-text">
+                                                    <span>Customer reply needs review</span>
+                                                    <small>Order #4498 - Complex request</small>
+                                                </div>
+                                            </div>
+                                            <div class="alert-item success">
+                                                <i class="fas fa-check-circle"></i>
+                                                <div class="alert-text">
+                                                    <span>12 orders delivered today</span>
+                                                    <small>All confirmed by recipients</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="dash-card tpl-performance">
+                                        <h4><i class="fas fa-warehouse"></i> 3PL Performance</h4>
+                                        <div class="tpl-list">
+                                            <div class="tpl-item">
+                                                <span class="tpl-name">Midwest Fulfillment</span>
+                                                <div class="tpl-metrics">
+                                                    <span class="metric good">99.1% on-time</span>
+                                                    <span class="metric">142 orders</span>
+                                                </div>
+                                            </div>
+                                            <div class="tpl-item">
+                                                <span class="tpl-name">Coastal Logistics</span>
+                                                <div class="tpl-metrics">
+                                                    <span class="metric good">97.8% on-time</span>
+                                                    <span class="metric">89 orders</span>
+                                                </div>
+                                            </div>
+                                            <div class="tpl-item">
+                                                <span class="tpl-name">Southern Ship Co</span>
+                                                <div class="tpl-metrics">
+                                                    <span class="metric warning">94.2% on-time</span>
+                                                    <span class="metric">16 orders</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-features">
+                    <div class="dash-feature" data-aos="fade-up">
+                        <i class="fas fa-search"></i>
+                        <h4>Instant Search</h4>
+                        <p>Find any order in seconds by customer name, order number, or tracking ID</p>
+                    </div>
+                    <div class="dash-feature" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-bell"></i>
+                        <h4>Smart Alerts</h4>
+                        <p>Get notified of exceptions before they become customer complaints</p>
+                    </div>
+                    <div class="dash-feature" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-chart-bar"></i>
+                        <h4>Performance Metrics</h4>
+                        <p>Compare 3PL performance and optimize your fulfillment network</p>
+                    </div>
+                    <div class="dash-feature" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-history"></i>
+                        <h4>Complete Audit Trail</h4>
+                        <p>Full history of every action, email, and status change</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why This Works Section -->
+        <section class="why-section section" id="why">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Why It Works</span>
+                    <h2 class="section-title">Built Different for <span class="highlight">Dock Companies</span></h2>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card" data-aos="fade-up">
+                        <div class="why-icon">
+                            <i class="fas fa-anchor"></i>
+                        </div>
+                        <h3>Built for Dock Companies</h3>
+                        <p>We understand LTL freight, seasonal shipping patterns, multi-component orders, and the unique challenges of dock and marine product fulfillment. This isn't generic software&mdash;it's purpose-built for your industry.</p>
+                    </div>
+                    <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="why-icon">
+                            <i class="fas fa-sliders-h"></i>
+                        </div>
+                        <h3>Adapts to YOUR Workflows</h3>
+                        <p>Keep using your existing payment processor, 3PLs, and communication style. We build around your processes, not the other way around. No forced migrations or workflow disruptions.</p>
+                    </div>
+                    <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="why-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Handles Edge Cases</h3>
+                        <p>Multi-shipment orders, address changes mid-fulfillment, partial deliveries, customer delays&mdash;we've seen it all. The system handles complexity gracefully while escalating what truly needs human judgment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Study Section -->
+        <section class="case-study section" id="case-study">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Success Story</span>
+                    <h2 class="section-title">Real Results: <span class="highlight">Rolling Barge</span></h2>
+                </div>
+
+                <div class="case-study-content">
+                    <div class="before-after" data-aos="fade-up">
+                        <div class="comparison-card before">
+                            <div class="comparison-header">
+                                <i class="fas fa-times-circle"></i>
+                                <h3>Before Automation</h3>
+                            </div>
+                            <ul>
+                                <li>Manual confirmation emails for every order</li>
+                                <li>Staff reading and responding to every reply</li>
+                                <li>Manual 3PL order entry</li>
+                                <li>Checking multiple portals for tracking</li>
+                                <li>Reactive problem solving</li>
+                                <li>Limited capacity for growth</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-card after">
+                            <div class="comparison-header">
+                                <i class="fas fa-check-circle"></i>
+                                <h3>After Automation</h3>
+                            </div>
+                            <ul>
+                                <li>Zero-touch order confirmations</li>
+                                <li>AI handles 85% of replies automatically</li>
+                                <li>Orders flow directly to 3PLs</li>
+                                <li>Unified dashboard for all tracking</li>
+                                <li>Proactive exception management</li>
+                                <li>Ready to scale 2x+ volume</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="results-stats" data-aos="fade-up">
+                        <div class="result-stat">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-suffix">%</span>
+                            <span class="stat-label">Confirmations Automated</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="stat-number" data-target="85">0</span>
+                            <span class="stat-suffix">%</span>
+                            <span class="stat-label">Replies Handled by AI</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="stat-number" data-target="2">0</span>
+                            <span class="stat-suffix">x</span>
+                            <span class="stat-label">Order Capacity, Same Team</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial" data-aos="fade-up">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <blockquote>
+                            "We went from spending half our day on order admin to barely thinking about it. The system just works. When customers reply, the right thing happens. When orders ship, customers get notified. When there's an exception, I know about it before the customer does. It's completely changed how we operate."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Cole</span>
+                                <span class="author-title">Operations Manager, Rolling Barge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROI Breakdown Section -->
+        <section class="roi-section section" id="roi">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Value Analysis</span>
+                    <h2 class="section-title">Complete <span class="highlight">ROI Breakdown</span></h2>
+                    <p class="section-subtitle">Conservative and realistic value estimates for your business</p>
+                </div>
+
+                <div class="roi-table-wrapper" data-aos="fade-up">
+                    <div class="roi-table">
+                        <div class="roi-header">
+                            <div class="roi-cell category">Benefit Category</div>
+                            <div class="roi-cell conservative">Conservative</div>
+                            <div class="roi-cell realistic">Realistic</div>
+                        </div>
+                        <div class="roi-row">
+                            <div class="roi-cell category">
+                                <i class="fas fa-users"></i>
+                                <span>Direct Labor Savings</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="31680">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="56640">$0</span>
+                            </div>
+                        </div>
+                        <div class="roi-row">
+                            <div class="roi-cell category">
+                                <i class="fas fa-exclamation-circle"></i>
+                                <span>Error Reduction</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="18000">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="36000">$0</span>
+                            </div>
+                        </div>
+                        <div class="roi-row">
+                            <div class="roi-cell category">
+                                <i class="fas fa-bolt"></i>
+                                <span>Faster Order Processing</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="24000">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="48000">$0</span>
+                            </div>
+                        </div>
+                        <div class="roi-row">
+                            <div class="roi-cell category">
+                                <i class="fas fa-smile"></i>
+                                <span>Customer Satisfaction</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="36000">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="54000">$0</span>
+                            </div>
+                        </div>
+                        <div class="roi-row">
+                            <div class="roi-cell category">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                <span>Scalability Value</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="36000">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="48000">$0</span>
+                            </div>
+                        </div>
+                        <div class="roi-row">
+                            <div class="roi-cell category">
+                                <i class="fas fa-eye"></i>
+                                <span>Visibility &amp; Control</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="15720">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="17700">$0</span>
+                            </div>
+                        </div>
+                        <div class="roi-row total">
+                            <div class="roi-cell category">
+                                <i class="fas fa-calculator"></i>
+                                <span>Total Annual Value</span>
+                            </div>
+                            <div class="roi-cell conservative">
+                                <span class="animated-number" data-target="161400">$0</span>
+                            </div>
+                            <div class="roi-cell realistic">
+                                <span class="animated-number" data-target="260340">$0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section section" id="timeline">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Implementation</span>
+                    <h2 class="section-title">6-Week <span class="highlight">Rollout Plan</span></h2>
+                    <p class="section-subtitle">Minimal disruption, maximum impact</p>
+                </div>
+
+                <div class="your-time-callout" data-aos="fade-up">
+                    <i class="fas fa-user-clock"></i>
+                    <div>
+                        <strong>Your Time Investment:</strong>
+                        <span>Only 15-20 hours total over 6 weeks</span>
+                    </div>
+                </div>
+
+                <div class="implementation-timeline" data-aos="fade-up">
+                    <div class="impl-week">
+                        <div class="week-marker">
+                            <span class="week-number">1</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Discovery &amp; Integration Setup</h4>
+                            <p>Connect your systems, map your workflows, configure email templates</p>
+                        </div>
+                    </div>
+                    <div class="impl-week">
+                        <div class="week-marker">
+                            <span class="week-number">2</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Phase 1: Order Confirmations</h4>
+                            <p>Automated confirmation emails go live</p>
+                        </div>
+                    </div>
+                    <div class="impl-week">
+                        <div class="week-marker">
+                            <span class="week-number">3</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Phase 2: AI Reply Handler</h4>
+                            <p>Train AI on your customer communication patterns</p>
+                        </div>
+                    </div>
+                    <div class="impl-week">
+                        <div class="week-marker">
+                            <span class="week-number">4</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Phase 3: 3PL Automation</h4>
+                            <p>Connect 3PL systems, configure routing rules</p>
+                        </div>
+                    </div>
+                    <div class="impl-week">
+                        <div class="week-marker">
+                            <span class="week-number">5</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Phase 4: Shipping Notifications</h4>
+                            <p>Automated tracking and delivery alerts</p>
+                        </div>
+                    </div>
+                    <div class="impl-week">
+                        <div class="week-marker">
+                            <span class="week-number">6</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Dashboard Launch &amp; Training</h4>
+                            <p>Order Command Center goes live, fine-tune system, train your team</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section section" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Questions</span>
+                    <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+                </div>
+
+                <div class="faq-list" data-aos="fade-up">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What if the AI makes a mistake handling a customer reply?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The AI is designed to be conservative. When it's not confident, it flags the message for human review rather than guessing. You maintain full oversight through the dashboard and can adjust automation rules anytime. Most importantly, you see every AI decision in the audit trail.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How does this work with our existing payment processor?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We integrate with your existing payment processor via webhook or API. Whether you use Stripe, Square, PayPal, or another provider, we capture new orders automatically. No changes to your checkout process required.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What about our multiple 3PL partners?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The system handles multiple 3PLs elegantly. We configure routing rules based on product type, customer location, or your preferences. The dashboard gives you unified visibility across all partners and lets you compare their performance.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How much of my team's time is needed during implementation?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We estimate 15-20 hours total over the 6-week implementation. This includes discovery meetings, reviewing configurations, testing, and training. We do the heavy lifting; your team provides guidance and approval.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What happens during peak season?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>This is where automation really shines. When order volume doubles or triples, your manual workload stays flat. The system scales automatically. We've seen clients handle 2x their normal volume with the same team size during peak seasons.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I still manually intervene when needed?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. The dashboard provides one-click manual overrides for any automated action. You can pause automation for specific orders, manually send communications, or adjust statuses. You're always in control.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do you handle address changes after an order is placed?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The AI Reply Handler recognizes address change requests and can update the order automatically before it ships. If an order has already shipped, it flags it for human review. The system always checks shipping status before making changes.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What about orders with multiple shipments?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Multi-shipment orders are handled natively. Each shipment is tracked independently, customers receive notifications for each, and the dashboard shows consolidated status. We understand that dock orders often involve multiple components shipping separately.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How secure is our customer data?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We use enterprise-grade security: encrypted data at rest and in transit, secure API connections, role-based access controls, and regular security audits. Your customer data never touches public AI models&mdash;we use private, dedicated infrastructure.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What if our 3PL's system goes down?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The system automatically queues orders during 3PL outages and retries when connectivity is restored. You receive immediate alerts about the issue. For critical situations, the dashboard lets you manually route orders to backup 3PLs.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do you handle LTL freight tracking?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We integrate with major LTL carriers to pull tracking updates automatically. The system understands LTL-specific statuses (pickup scheduled, in transit, out for delivery) and translates them into customer-friendly notifications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section section" id="contact">
+            <div class="container">
+                <div class="cta-wrapper">
+                    <div class="cta-content" data-aos="fade-up">
+                        <h2>Ready to Get Your<br><span class="highlight">Time Back?</span></h2>
+                        <p>Stop drowning in order admin. Let's build an automation system that works while you focus on growing your business.</p>
+                        <div class="cta-buttons">
+                            <a href="#contact-form" class="btn btn-primary btn-large">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule a Call
+                            </a>
+                            <button type="button" class="btn btn-secondary" id="shareProposal">
+                                <i class="fas fa-share-alt"></i>
+                                <span>Share Proposal</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper" data-aos="fade-up" data-aos-delay="100" id="contact-form">
+                        <form class="contact-form" id="contactForm" action="https://formsubmit.co/stuart@soule.net" method="POST">
+                            <h3>Let's Talk</h3>
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company *</label>
+                                <input type="text" id="company" name="company" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Tell us about your current order volume and fulfillment challenges..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Message Sent!</h4>
+                            <p>We'll be in touch within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="company-info">
+                    <div class="company-logo">
+                        <i class="fas fa-anchor"></i>
+                        <span>Tommy Docks</span>
+                    </div>
+                    <p>Weston, Wisconsin</p>
+                    <p>Dock, Gangway &amp; Bridge Manufacturing</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Tommy Docks. All rights reserved.</p>
+                <p>Order Fulfillment Automation Proposal</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
